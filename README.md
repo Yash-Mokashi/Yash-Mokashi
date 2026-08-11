@@ -1,4 +1,4 @@
-![Banner](https://github.com/Yash-Mokashi/Yash-Mokashi/blob/main/banner.png)
+![Banner](https://github.com/Yash-Mokashi/Yash-Mokashi/blob/main/banner.jpeg)
 
 <h1 align="center">Hi 👋, I'm Yash Mokashi</h1>
 
