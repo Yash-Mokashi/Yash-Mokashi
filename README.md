@@ -1,58 +1,234 @@
 ![Banner](https://github.com/Yash-Mokashi/Yash-Mokashi/blob/main/banner.png)
 
 <h1 align="center">Hi 👋, I'm Yash Mokashi</h1>
-<h3 align="center">Aspiring Software Engineer | Full-Stack Developer</h3>
 
-<h3>About me:</h3>
-<p>
-I'm a <strong>Software Engineer</strong> 👨‍💻 and <strong>Full-Stack Developer</strong>  passionate about building efficient applications. My tech stack includes frontend technologies like <strong>HTML, CSS, JavaScript, React, and TailwindCSS</strong> 🌐, along with backend skills in <strong>Java, Spring Boot, and MySQL</strong> 🛠️. I also work with <strong>AWS, Postman, Git, and Github</strong>.
+<h3 align="center">
+AI Full-Stack Developer | SaaS Builder | Software Engineer
+</h3>
+
+<p align="center">
+Building AI-powered products from frontend to backend, databases, infrastructure, and production deployment.
 </p>
 
-<p>
-  I use my development skills to build projects like:
+---
 
-- Sorting Algorithm Visualizer: An interactive tool to visualize sorting algorithms, built with React and JavaScript.
-- Zentry MetaGame Landing Page: A responsive landing page using React, Tailwind CSS, and GSAP with smooth animations.
-- Project Management System - Backend: A backend system built with Spring Boot, Maven, and MySQL for managing projects, users, and issues, also deployed on the AWS cloud.
-- ZenTube: A Chrome Extension to remove distractions and improve focus while browsing YouTube.
-</p>
-<p>
-With a background in <strong>product design</strong> and <strong>problem-solving</strong> 🔧, I have optimized metal 3D printers at Intech Additive Solutions, provided design services on Fiverr, instructed courses on edtech platforms, and led a college design team in the Robocon competition 🏆.
-</p>
+## 👨‍💻 About Me
 
-<p>
-Holding a <strong>B.Tech in Mechatronics and Automation</strong> 🎓, I am now transitioning into the software industry to apply my engineering expertise in solving real-world problems through technology. Currently, I am exploring <strong>full-stack development, system design, and DSA</strong> 💡 to enhance my problem-solving skills.
-</p>
+I'm an **AI Full-Stack Developer and Software Engineer** focused on building practical AI-powered applications and SaaS products.
 
-<p>
-I'm always open to learning, collaborating, and contributing to impactful projects. Looking for opportunities to grow and innovate! 🚀
-</p>
+I enjoy working across the complete product stack — from designing responsive frontend experiences to building backend APIs, database systems, AI workflows, analytics pipelines, authentication, payments, and production infrastructure.
 
-- 📫 Contact me: **yashmokashi013@gmail.com**
+My current focus is on:
 
-<h3 align="left">Connect with me:</h3>
+- 🤖 AI-powered applications and intelligent agents
+- ⚛️ React-based frontend development
+- ⚡ FastAPI and backend systems
+- 🗄️ PostgreSQL, MySQL, SQL Server, Snowflake & Neo4j
+- 📊 Data analytics and visualization
+- 🧠 LLM integration and AI workflows
+- 🐍 Python-based analytics
+- ☁️ Cloud infrastructure and Docker deployments
+- 🔐 Authentication, security, payments, and production SaaS architecture
+
+---
+
+## 🚀 Currently Building — DataBlips
+
+### [DataBlips](https://datablips.com)
+
+**DataBlips is an AI data analyst for databases and files.**
+
+Users can connect databases such as PostgreSQL, MySQL, SQL Server, and Snowflake, or analyze CSV, Excel, and SQLite files, then ask questions about their data in plain English.
+
+For example:
+
+> “Why did revenue drop last month?”
+
+> “Which products are performing best?”
+
+> “What needs my attention this week?”
+
+DataBlips can inspect the available data, execute validated SQL, perform deeper analytics when needed, and return clear explanations with charts, tables, SQL, and follow-up questions.
+
+### What I've worked on while building DataBlips
+
+- 🤖 Built an AI agent loop for autonomous data analysis
+- 🧠 Integrated LLM-based reasoning and tool execution
+- 🗄️ Built support for PostgreSQL, MySQL, SQL Server, and Snowflake
+- 📁 Built browser-local CSV, Excel, and SQLite analysis
+- 📊 Implemented charts, tables, analytics, and data exploration
+- 🐍 Added browser-side Python analytics using Pyodide
+- 🔎 Built SQL validation and result-grounding systems
+- 🔐 Implemented Firebase authentication and secure sessions
+- 💳 Built prepaid credit billing and payment flows
+- 🧩 Implemented schema indexing and intelligent question suggestions
+- 🐳 Deployed and managed production services with Docker
+- 📈 Integrated analytics, monitoring, diagnostics, and admin tooling
+
+🎥 **Demo:**  
+https://youtu.be/oNcEJ6wI2ME
+
+🌐 **Try it:**  
+https://datablips.com
+
+---
+
+## 🛠️ Tech Stack
+
+### AI & Data
+
 <p align="left">
-<a href="https://twitter.com/yash_mokashi_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="yash_mokashi_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/yashmokashi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yashmokashi" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/yash_mokashi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="yash_mokashi" height="30" width="40" /></a>
+<img src="https://skillicons.dev/icons?i=python" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-<a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.netlify.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/netlify/netlify-icon.svg" alt="netlify" width="40" height="40"/> </a>
-<a href="https://maven.apache.org/" target="_blank" rel="noreferrer"> <img src="https://maven.apache.org/images/maven-logo-black-on-white.png" alt="maven" width="40" height="40"/> </a>
-<a href="https://junit.org/" target="_blank" rel="noreferrer"> <img src="https://junit.org/junit5/assets/img/junit5-logo.png" alt="junit" width="40" height="40"/> </a>
-<a href="https://github.com/features/copilot" target="_blank" rel="noreferrer"> <img src="https://github.githubassets.com/images/modules/site/copilot/copilot.png" alt="github copilot" width="40" height="40"/> </a>
+- Large Language Models
+- AI Agents & Tool Calling
+- Gemini
+- DeepSeek
+- Pyodide
+- DuckDB
+- Data Analytics
+- Natural Language to SQL
+- Retrieval & Embeddings
+
+### Frontend
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,javascript,html,css,tailwind,vite" />
+</p>
+
+- React
+- JavaScript
+- Tailwind CSS
+- Vite
+- Responsive UI
+- Data Visualization
+
+### Backend
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,fastapi,java,spring" />
+</p>
+
+- FastAPI
+- Python
+- REST APIs
+- Java
+- Spring Boot
+- Authentication & Authorization
+- Background Processing
+- Streaming APIs
+
+### Databases
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+- PostgreSQL
+- MySQL
+- SQL Server
+- Snowflake
+- Neo4j
+- SQLite
+- DuckDB
+
+### Infrastructure & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,postman" />
+</p>
+
+- Docker
+- Linux
+- AWS
+- Git & GitHub
+- Caddy
+- Redis
+- Postman
+- CI/CD & Production Deployment
+
+---
+
+## 🧩 Other Projects
+
+### 🔹 Sorting Algorithm Visualizer
+
+Interactive visualization of sorting algorithms built with **React and JavaScript**.
+
+### 🔹 Project Management System
+
+Backend project management platform built using **Spring Boot, Maven, MySQL, and AWS** for managing users, projects, and issues.
+
+### 🔹 ZenTube
+
+Chrome extension designed to remove distractions and improve focus while using YouTube.
+
+---
+
+## ⚙️ Engineering Background
+
+Before focusing fully on software and AI, I worked across engineering, product design, and technical problem-solving.
+
+My background includes:
+
+- Optimizing metal 3D printing systems at **Intech Additive Solutions**
+- Providing product/design services through **Fiverr**
+- Teaching technical courses on EdTech platforms
+- Leading a college design team in the **Robocon competition**
+- B.Tech in **Mechatronics and Automation**
+
+That engineering background continues to influence how I approach software — understand the system, break down the problem, build, test, measure, and improve.
+
+---
+
+## 🌱 What I'm Exploring
+
+Currently going deeper into:
+
+- AI Agent Architecture
+- LLM Application Engineering
+- System Design
+- Distributed Systems
+- Backend Architecture
+- Database Systems
+- AI Analytics
+- SaaS Engineering
+- Production AI Infrastructure
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in:
+
+- AI & SaaS products
+- Full-stack engineering
+- Developer tools
+- Data & analytics products
+- Startup building
+- Open-source collaboration
+
+📫 **Email:** yashmokashi013@gmail.com
+
+<p align="left">
+
+<a href="https://twitter.com/yash_mokashi_" target="_blank">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40"/>
+</a>
+
+<a href="https://linkedin.com/in/yashmokashi" target="_blank">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
+</a>
+
+<a href="https://www.leetcode.com/yash_mokashi" target="_blank">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+<b>Building AI products that turn complex workflows into simple experiences.</b>
 </p>
