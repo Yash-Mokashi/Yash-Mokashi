@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋, I'm Yash Mokashi</h1>
 
 <h3 align="center">
-AI Full-Stack Developer | SaaS Builder | Software Engineer
+AI Software Developer
 </h3>
 
 <p align="center">
